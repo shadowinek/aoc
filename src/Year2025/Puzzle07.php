@@ -105,8 +105,7 @@ class Puzzle07 extends AbstractPuzzle
         return array_sum($timelines[$this->maxRow - 1]);
     }
 
-    private
-    function print(): void
+    private function print(): void
     {
         for ($i = 0; $i < $this->maxRow; $i++) {
             for ($j = 0; $j < $this->maxCol; $j++) {

@@ -170,4 +170,3 @@ class Group
         return count($this->boxes);
     }
 }
-
